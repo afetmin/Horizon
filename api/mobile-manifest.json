@@ -1,10 +1,24 @@
 {
   "version": "3",
-  "generated_at": "2026-12-10T12:44:56.307589Z",
+  "generated_at": "2026-12-11T13:26:42.482575Z",
   "source": "github-cdn",
   "repository": "afetmin/Horizon",
   "git_ref": "gh-pages",
   "items": [
+    {
+      "id": "2026-12-11-zh",
+      "date": "2026-12-11",
+      "lang": "zh",
+      "title": "Horizon Summary: 2026-12-11 (ZH)",
+      "url": "https://cdn.jsdelivr.net/gh/afetmin/Horizon@gh-pages/_posts/2026-12-11-summary-zh.md"
+    },
+    {
+      "id": "2026-12-11-en",
+      "date": "2026-12-11",
+      "lang": "en",
+      "title": "Horizon Summary: 2026-12-11 (EN)",
+      "url": "https://cdn.jsdelivr.net/gh/afetmin/Horizon@gh-pages/_posts/2026-12-11-summary-en.md"
+    },
     {
       "id": "2026-12-10-zh",
       "date": "2026-12-10",
